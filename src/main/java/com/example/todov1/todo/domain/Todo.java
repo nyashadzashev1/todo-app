@@ -23,7 +23,7 @@ public class Todo{
     @Column(name = "name",nullable = false)
     private String name;
 
-    @Column(name = "todo_description",nullable = false)
+    @Column(name = "task_description",nullable = false)
     private String taskDescription;
 
     @Column(name = "task_date")
